@@ -1,0 +1,33 @@
+node_modules/
+server/node_modules/
+client/node_modules/
+
+# Environment
+server/.env
+.env
+*.env.local
+
+# Build outputs
+client/dist/
+client/dist-ssr/
+
+# Logs
+*.log
+npm-debug.log*
+server/logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Tesseract cache
+tessdata/
+
+# Uploads (if storing locally)
+server/uploads/
